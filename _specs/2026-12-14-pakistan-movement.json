@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Pak Studies • Pakistan Movement 1906–1947",
+ "title": "Pakistan Movement 1906–1947",
+ "topic": "Pakistan Movement key events, 1906–1947",
+ "area": "Pakistan Studies",
+ "caption_hook": "10 PPSC MCQs on the Pakistan Movement, 1906–1947. Can you get 8/10? 🇵🇰",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#PakistanStudies",
+  "#PakistanMovement",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "The All-India Muslim League was founded in:",
+   "o": [
+    "1905",
+    "1909",
+    "1906",
+    "1911"
+   ],
+   "a": 2,
+   "why": "Founded at Dhaka in December 1906."
+  },
+  {
+   "q": "Who led the Simla Deputation of 1906?",
+   "o": [
+    "Sir Agha Khan III",
+    "Nawab Salimullah",
+    "Sir Syed Ahmad Khan",
+    "Quaid-e-Azam"
+   ],
+   "a": 0,
+   "why": "It met Viceroy Lord Minto at Simla."
+  },
+  {
+   "q": "Separate electorates for Muslims were granted by:",
+   "o": [
+    "Lucknow Pact",
+    "Minto-Morley Reforms",
+    "Govt. of India Act 1935",
+    "Montagu-Chelmsford Reforms"
+   ],
+   "a": 1,
+   "why": "Indian Councils Act 1909."
+  },
+  {
+   "q": "The Lucknow Pact between the League and Congress was signed in:",
+   "o": [
+    "1913",
+    "1919",
+    "1920",
+    "1916"
+   ],
+   "a": 3,
+   "why": "Congress accepted separate electorates in it."
+  },
+  {
+   "q": "Quaid-e-Azam's Fourteen Points were presented in:",
+   "o": [
+    "1927",
+    "1929",
+    "1928",
+    "1930"
+   ],
+   "a": 1,
+   "why": "A reply to the Nehru Report of 1928."
+  },
+  {
+   "q": "Who delivered the Allahabad Address of 1930?",
+   "o": [
+    "Maulana Jauhar",
+    "Ch. Rahmat Ali",
+    "Allama Iqbal",
+    "Quaid-e-Azam"
+   ],
+   "a": 2,
+   "why": "He proposed a Muslim state in north-west India."
+  },
+  {
+   "q": "The name 'Pakistan' was coined by:",
+   "o": [
+    "Ch. Rahmat Ali",
+    "Allama Iqbal",
+    "Liaquat Ali Khan",
+    "Sir Syed Ahmad Khan"
+   ],
+   "a": 0,
+   "why": "In his 1933 pamphlet 'Now or Never'."
+  },
+  {
+   "q": "Direct Action Day was observed in:",
+   "o": [
+    "1942",
+    "1945",
+    "1947",
+    "1946"
+   ],
+   "a": 3,
+   "why": "After the Cabinet Mission Plan broke down."
+  },
+  {
+   "q": "The 3rd June Plan of 1947 was announced by:",
+   "o": [
+    "Lord Wavell",
+    "Lord Mountbatten",
+    "Lord Linlithgow",
+    "Clement Attlee"
+   ],
+   "a": 1,
+   "why": "The last Viceroy's partition plan."
+  },
+  {
+   "q": "The Indian Independence Act was passed by the British Parliament in:",
+   "o": [
+    "July 1947",
+    "June 1947",
+    "August 1947",
+    "March 1947"
+   ],
+   "a": 0,
+   "why": "It received royal assent on 18 July 1947."
+  }
+ ]
+}

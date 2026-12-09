@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Pak Studies • Lahore Resolution 1940",
+ "title": "Lahore Resolution 1940",
+ "topic": "Lahore Resolution 1940",
+ "area": "Pakistan Studies",
+ "caption_hook": "10 PPSC MCQs on the Lahore Resolution 1940. Can you get 8/10? 🇵🇰",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#PakistanStudies",
+  "#LahoreResolution",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "The Lahore Resolution was presented on:",
+   "o": [
+    "14 August 1940",
+    "23 March 1940",
+    "23 March 1946",
+    "30 December 1940"
+   ],
+   "a": 1,
+   "why": "Moved at the League's 22–24 March 1940 session."
+  },
+  {
+   "q": "Who moved the Lahore Resolution?",
+   "o": [
+    "Liaquat Ali Khan",
+    "Allama Iqbal",
+    "A.K. Fazlul Haq",
+    "Sikandar Hayat Khan"
+   ],
+   "a": 2,
+   "why": "Sher-e-Bangal, then Premier of Bengal."
+  },
+  {
+   "q": "Who presided over the 1940 Lahore session?",
+   "o": [
+    "Quaid-e-Azam",
+    "Liaquat Ali Khan",
+    "Sir Agha Khan",
+    "Allama Iqbal"
+   ],
+   "a": 0,
+   "why": "Jinnah presided as League president."
+  },
+  {
+   "q": "Where in Lahore was the session held?",
+   "o": [
+    "Mochi Gate",
+    "Shalimar Bagh",
+    "Lawrence Garden",
+    "Minto Park"
+   ],
+   "a": 3,
+   "why": "Now Iqbal Park, site of Minar-e-Pakistan."
+  },
+  {
+   "q": "It was which annual session of the Muslim League?",
+   "o": [
+    "25th",
+    "27th",
+    "30th",
+    "21st"
+   ],
+   "a": 1,
+   "why": "The 27th annual session, held in Lahore."
+  },
+  {
+   "q": "Who seconded it on behalf of the United Provinces (UP)?",
+   "o": [
+    "Zafar Ali Khan",
+    "Abdullah Haroon",
+    "Ch. Khaliquzzaman",
+    "Aurangzeb Khan"
+   ],
+   "a": 2,
+   "why": "Others seconded for Punjab, Sindh and NWFP."
+  },
+  {
+   "q": "Which word is NOT in the resolution's text?",
+   "o": [
+    "Pakistan",
+    "Muslims",
+    "Independent States",
+    "Units"
+   ],
+   "a": 0,
+   "why": "The word 'Pakistan' never appears in it."
+  },
+  {
+   "q": "Who first dubbed it the 'Pakistan Resolution'?",
+   "o": [
+    "British government",
+    "Hindu press",
+    "Ch. Rahmat Ali",
+    "Congress Working Committee"
+   ],
+   "a": 1,
+   "why": "The Hindu press called it the Pakistan demand."
+  },
+  {
+   "q": "The 1946 Delhi Convention changed 'Independent States' to:",
+   "o": [
+    "Dominions",
+    "Federation",
+    "Provinces",
+    "One sovereign State"
+   ],
+   "a": 3,
+   "why": "Plural 'States' became one 'State'."
+  },
+  {
+   "q": "Who moved the 1946 Delhi Resolution?",
+   "o": [
+    "H.S. Suhrawardy",
+    "Khawaja Nazimuddin",
+    "Liaquat Ali Khan",
+    "A.K. Fazlul Haq"
+   ],
+   "a": 0,
+   "why": "At the League legislators' convention, Delhi."
+  }
+ ]
+}

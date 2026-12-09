@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Islamic Studies • Khulafa-e-Rashideen",
+ "title": "Khulafa-e-Rashideen",
+ "topic": "Khulafa-e-Rashideen (the Rightly Guided Caliphs)",
+ "area": "Islamic Studies",
+ "caption_hook": "10 PPSC MCQs on the Khulafa-e-Rashideen. Can you get 8/10? 🕌",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#IslamicStudies",
+  "#IslamicHistory",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "The first Caliph of Islam was:",
+   "o": [
+    "Hazrat Umar (RA)",
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Ali (RA)"
+   ],
+   "a": 1,
+   "why": "Chosen at Saqifa Bani Saida after the Prophet ﷺ."
+  },
+  {
+   "q": "The caliphate of Hazrat Abu Bakr (RA) lasted about:",
+   "o": [
+    "10 years",
+    "5 years",
+    "2 years 3 months",
+    "12 years"
+   ],
+   "a": 2,
+   "why": "From 632 to 634 AD."
+  },
+  {
+   "q": "The title 'Al-Farooq' was given to:",
+   "o": [
+    "Hazrat Umar (RA)",
+    "Hazrat Ali (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Abu Bakr (RA)"
+   ],
+   "a": 0,
+   "why": "It means one who tells right from wrong."
+  },
+  {
+   "q": "The Hijri calendar was introduced by:",
+   "o": [
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Ali (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Umar (RA)"
+   ],
+   "a": 3,
+   "why": "Dated from the Hijrah to Madinah."
+  },
+  {
+   "q": "The title 'Jami-ul-Quran' belongs to:",
+   "o": [
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Umar (RA)",
+    "Hazrat Ali (RA)"
+   ],
+   "a": 1,
+   "why": "He issued one standard copy of the Quran."
+  },
+  {
+   "q": "Who was called 'Zun-Nurain' (possessor of two lights)?",
+   "o": [
+    "Hazrat Ali (RA)",
+    "Hazrat Umar (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Abu Bakr (RA)"
+   ],
+   "a": 2,
+   "why": "He married two daughters of the Prophet ﷺ."
+  },
+  {
+   "q": "The fourth Caliph of Islam was:",
+   "o": [
+    "Hazrat Ali (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Hassan (RA)",
+    "Hazrat Umar (RA)"
+   ],
+   "a": 0,
+   "why": "He became Caliph in 656 AD."
+  },
+  {
+   "q": "Which Caliph moved the capital from Madinah to Kufa?",
+   "o": [
+    "Hazrat Umar (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Ali (RA)"
+   ],
+   "a": 3,
+   "why": "Kufa was in present-day Iraq."
+  },
+  {
+   "q": "The Battle of Yarmouk was fought during the caliphate of:",
+   "o": [
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Umar (RA)",
+    "Hazrat Ali (RA)",
+    "Hazrat Usman (RA)"
+   ],
+   "a": 1,
+   "why": "Fought against the Byzantines in 636 AD."
+  },
+  {
+   "q": "The Khulafa-e-Rashideen period lasted about:",
+   "o": [
+    "30 years",
+    "40 years",
+    "25 years",
+    "50 years"
+   ],
+   "a": 0,
+   "why": "From 632 to 661 AD."
+  }
+ ]
+}

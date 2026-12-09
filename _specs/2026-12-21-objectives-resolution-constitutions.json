@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Pak Studies • Constitutions of Pakistan",
+ "title": "Objectives Resolution & Constitutions",
+ "topic": "Objectives Resolution 1949 and the 1956, 1962, 1973 constitutions",
+ "area": "Pakistan Studies",
+ "caption_hook": "10 PPSC MCQs on the Objectives Resolution and Pakistan's constitutions. Can you get 8/10? 📜",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#PakistanStudies",
+  "#ConstitutionOfPakistan",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "The Objectives Resolution was passed on:",
+   "o": [
+    "14 August 1948",
+    "12 March 1949",
+    "23 March 1949",
+    "11 August 1947"
+   ],
+   "a": 1,
+   "why": "Passed by the Constituent Assembly."
+  },
+  {
+   "q": "Who moved the Objectives Resolution?",
+   "o": [
+    "Quaid-e-Azam",
+    "Khawaja Nazimuddin",
+    "Liaquat Ali Khan",
+    "Ghulam Muhammad"
+   ],
+   "a": 2,
+   "why": "The first Prime Minister of Pakistan."
+  },
+  {
+   "q": "In the 1973 Constitution, the Objectives Resolution is Article:",
+   "o": [
+    "2A",
+    "1",
+    "25",
+    "9"
+   ],
+   "a": 0,
+   "why": "Added as a substantive part in 1985."
+  },
+  {
+   "q": "Pakistan's first constitution came into force on:",
+   "o": [
+    "14 August 1956",
+    "12 March 1956",
+    "29 February 1956",
+    "23 March 1956"
+   ],
+   "a": 3,
+   "why": "Pakistan became a republic that day."
+  },
+  {
+   "q": "The 1956 Constitution gave Pakistan the name:",
+   "o": [
+    "Federal Republic",
+    "Islamic Republic of Pakistan",
+    "Dominion of Pakistan",
+    "Republic of Pakistan"
+   ],
+   "a": 1,
+   "why": "The name has stayed ever since."
+  },
+  {
+   "q": "The 1962 Constitution introduced a:",
+   "o": [
+    "Parliamentary system",
+    "Presidential system",
+    "Monarchy",
+    "Confederation"
+   ],
+   "a": 1,
+   "why": "Power was centred in the President."
+  },
+  {
+   "q": "The 1962 Constitution was given by:",
+   "o": [
+    "Iskander Mirza",
+    "Yahya Khan",
+    "Z.A. Bhutto",
+    "Ayub Khan"
+   ],
+   "a": 3,
+   "why": "Enforced during his martial-law era."
+  },
+  {
+   "q": "The 1973 Constitution came into force on:",
+   "o": [
+    "14 August 1973",
+    "23 March 1973",
+    "10 April 1973",
+    "12 April 1973"
+   ],
+   "a": 0,
+   "why": "Passed earlier by the National Assembly."
+  },
+  {
+   "q": "The 1973 Constitution was made during the government of:",
+   "o": [
+    "Ayub Khan",
+    "Z.A. Bhutto",
+    "Zia-ul-Haq",
+    "Yahya Khan"
+   ],
+   "a": 1,
+   "why": "It was passed unanimously."
+  },
+  {
+   "q": "How many articles did the 1973 Constitution originally have?",
+   "o": [
+    "234",
+    "250",
+    "280",
+    "300"
+   ],
+   "a": 2,
+   "why": "It also has schedules and later amendments."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Geography • Rivers of Pakistan",
+ "title": "Rivers of Pakistan",
+ "topic": "The Indus and its tributaries",
+ "area": "Geography",
+ "caption_hook": "10 PPSC MCQs on the rivers of Pakistan. Can you get 8/10? 🌊",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#PakistanGeography",
+  "#IndusRiver",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "The longest river of Pakistan is the:",
+   "o": [
+    "Jhelum",
+    "Chenab",
+    "Indus",
+    "Ravi"
+   ],
+   "a": 2,
+   "why": "It flows the whole length of the country."
+  },
+  {
+   "q": "The Indus rises near:",
+   "o": [
+    "Lake Mansarovar",
+    "Wular Lake",
+    "Baltoro Glacier",
+    "Siachen Glacier"
+   ],
+   "a": 0,
+   "why": "Its source is in Tibet, near Lake Mansarovar."
+  },
+  {
+   "q": "The Indus falls into the:",
+   "o": [
+    "Bay of Bengal",
+    "Arabian Sea",
+    "Persian Gulf",
+    "Gulf of Oman"
+   ],
+   "a": 1,
+   "why": "Its delta lies in southern Sindh."
+  },
+  {
+   "q": "Which river is NOT a tributary of the Indus?",
+   "o": [
+    "Jhelum",
+    "Kabul",
+    "Chenab",
+    "Ganges"
+   ],
+   "a": 3,
+   "why": "The Ganges flows into the Bay of Bengal."
+  },
+  {
+   "q": "The Panjnad joins the Indus near:",
+   "o": [
+    "Attock",
+    "Kalabagh",
+    "Mithankot",
+    "Sukkur"
+   ],
+   "a": 2,
+   "why": "Panjnad carries the five Punjab rivers."
+  },
+  {
+   "q": "The Kabul River joins the Indus near:",
+   "o": [
+    "Attock",
+    "Mianwali",
+    "Dera Ismail Khan",
+    "Tarbela"
+   ],
+   "a": 0,
+   "why": "The two meet just north of Attock."
+  },
+  {
+   "q": "Tarbela Dam is built on the river:",
+   "o": [
+    "Jhelum",
+    "Indus",
+    "Chenab",
+    "Swat"
+   ],
+   "a": 1,
+   "why": "One of the world's largest earth-filled dams."
+  },
+  {
+   "q": "Mangla Dam is built on the river:",
+   "o": [
+    "Indus",
+    "Chenab",
+    "Ravi",
+    "Jhelum"
+   ],
+   "a": 3,
+   "why": "It lies in Mirpur, Azad Kashmir."
+  },
+  {
+   "q": "Under the Indus Waters Treaty, which river went to Pakistan?",
+   "o": [
+    "Ravi",
+    "Sutlej",
+    "Chenab",
+    "Beas"
+   ],
+   "a": 2,
+   "why": "Pakistan got the western rivers: Indus, Jhelum, Chenab."
+  },
+  {
+   "q": "Lahore stands on the bank of the river:",
+   "o": [
+    "Ravi",
+    "Sutlej",
+    "Chenab",
+    "Jhelum"
+   ],
+   "a": 0,
+   "why": "The Ravi flows along Lahore's north-west."
+  }
+ ]
+}

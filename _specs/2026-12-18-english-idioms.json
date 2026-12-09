@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "English • 10 Common Idioms",
+ "title": "10 Idioms for PPSC",
+ "topic": "Common English idioms",
+ "area": "English",
+ "caption_hook": "10 English idioms that keep coming up in PPSC papers. Can you get 8/10? ✍️",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#EnglishIdioms",
+  "#PPSCEnglish",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "Meaning of \"a piece of cake\":",
+   "o": [
+    "A small reward",
+    "Something very easy",
+    "A sweet dish",
+    "A small share"
+   ],
+   "a": 1,
+   "why": "Example: The test was a piece of cake."
+  },
+  {
+   "q": "Meaning of \"bite the bullet\":",
+   "o": [
+    "Face hardship bravely",
+    "Speak angrily",
+    "Hurt someone",
+    "Avoid a problem"
+   ],
+   "a": 0,
+   "why": "Accept something hard and get on with it."
+  },
+  {
+   "q": "Meaning of \"once in a blue moon\":",
+   "o": [
+    "Every night",
+    "At midnight",
+    "Very rarely",
+    "Very often"
+   ],
+   "a": 2,
+   "why": "Something that hardly ever happens."
+  },
+  {
+   "q": "Meaning of \"hit the nail on the head\":",
+   "o": [
+    "Make a mistake",
+    "Work hard",
+    "Lose temper",
+    "Say exactly the right thing"
+   ],
+   "a": 3,
+   "why": "To describe a problem precisely."
+  },
+  {
+   "q": "Meaning of \"spill the beans\":",
+   "o": [
+    "Waste food",
+    "Reveal a secret",
+    "Make a mess",
+    "Tell a lie"
+   ],
+   "a": 1,
+   "why": "Let out information that was hidden."
+  },
+  {
+   "q": "Meaning of \"under the weather\":",
+   "o": [
+    "Feeling unwell",
+    "Outdoors in rain",
+    "Very busy",
+    "Feeling cold"
+   ],
+   "a": 0,
+   "why": "Example: I'm a bit under the weather today."
+  },
+  {
+   "q": "Meaning of \"burn the midnight oil\":",
+   "o": [
+    "Waste money",
+    "Cook late",
+    "Work late into the night",
+    "Save fuel"
+   ],
+   "a": 2,
+   "why": "Study or work until very late."
+  },
+  {
+   "q": "Meaning of \"cry over spilt milk\":",
+   "o": [
+    "Weep loudly",
+    "Waste resources",
+    "Blame others",
+    "Regret what can't be undone"
+   ],
+   "a": 3,
+   "why": "No use worrying about past mistakes."
+  },
+  {
+   "q": "Meaning of \"break the ice\":",
+   "o": [
+    "End a friendship",
+    "Start a conversation",
+    "Cause trouble",
+    "Break a rule"
+   ],
+   "a": 1,
+   "why": "Ease the tension when people first meet."
+  },
+  {
+   "q": "Meaning of \"a blessing in disguise\":",
+   "o": [
+    "A good thing that first seemed bad",
+    "A hidden prayer",
+    "A secret gift",
+    "A false friend"
+   ],
+   "a": 0,
+   "why": "A setback that turns out well."
+  }
+ ]
+}

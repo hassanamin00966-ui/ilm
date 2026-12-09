@@ -1,0 +1,129 @@
+{
+ "type": "carousel",
+ "label": "Weekly Test #1 • Mixed MCQs",
+ "title": "Weekly Test #1",
+ "tag": "10 MIXED MCQs",
+ "hook": "How much did you revise?",
+ "topic": "Mixed revision: Pak Studies, Geography, Islamic Studies, English",
+ "area": "Mixed",
+ "caption_hook": "Weekly Test #1: 10 mixed PPSC MCQs from this week's topics. Can you get 8/10? 📝\n\nWant a full-length practice paper? Take our free PPSC mock test (link in bio).",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#MockTest",
+  "#OnePaperMCQs",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "The Nehru Report was published in:",
+   "o": [
+    "1926",
+    "1928",
+    "1930",
+    "1932"
+   ],
+   "a": 1,
+   "why": "Jinnah's Fourteen Points answered it."
+  },
+  {
+   "q": "The Cabinet Mission came to India in:",
+   "o": [
+    "1946",
+    "1944",
+    "1942",
+    "1947"
+   ],
+   "a": 0,
+   "why": "It proposed a three-group federation."
+  },
+  {
+   "q": "Iqbal and Gandhi both attended the Second Round Table Conference in:",
+   "o": [
+    "1930",
+    "1932",
+    "1931",
+    "1935"
+   ],
+   "a": 2,
+   "why": "Held in London in late 1931."
+  },
+  {
+   "q": "The Jhelum rises from:",
+   "o": [
+    "Lake Mansarovar",
+    "Rohtang Pass",
+    "Siachen Glacier",
+    "Verinag Spring"
+   ],
+   "a": 3,
+   "why": "Verinag is in the Kashmir valley."
+  },
+  {
+   "q": "The Jhelum and Chenab meet near:",
+   "o": [
+    "Panjnad",
+    "Trimmu",
+    "Attock",
+    "Taunsa"
+   ],
+   "a": 1,
+   "why": "Trimmu Headworks is near Jhang."
+  },
+  {
+   "q": "The Battle of Qadisiyyah was fought during the caliphate of:",
+   "o": [
+    "Hazrat Umar (RA)",
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Usman (RA)",
+    "Hazrat Ali (RA)"
+   ],
+   "a": 0,
+   "why": "Muslims defeated the Persians, 636 AD."
+  },
+  {
+   "q": "The Battle of Siffin took place during the caliphate of:",
+   "o": [
+    "Hazrat Usman (RA)",
+    "Hazrat Umar (RA)",
+    "Hazrat Ali (RA)",
+    "Hazrat Abu Bakr (RA)"
+   ],
+   "a": 2,
+   "why": "Fought in 657 AD."
+  },
+  {
+   "q": "The title 'Ghani' (generous) belongs to:",
+   "o": [
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Ali (RA)",
+    "Hazrat Umar (RA)",
+    "Hazrat Usman (RA)"
+   ],
+   "a": 3,
+   "why": "Known for spending his wealth for Islam."
+  },
+  {
+   "q": "Meaning of \"let the cat out of the bag\":",
+   "o": [
+    "Free an animal",
+    "Reveal a secret",
+    "Start a fight",
+    "Waste time"
+   ],
+   "a": 1,
+   "why": "Same sense as 'spill the beans'."
+  },
+  {
+   "q": "Meaning of \"at the eleventh hour\":",
+   "o": [
+    "At the last moment",
+    "Late at night",
+    "Too early",
+    "On time"
+   ],
+   "a": 0,
+   "why": "Example: He submitted at the eleventh hour."
+  }
+ ]
+}

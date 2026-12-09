@@ -1,0 +1,64 @@
+{
+ "type": "reel",
+ "label": "Maths • Percentage Shortcuts",
+ "topic": "Percentage shortcuts",
+ "area": "Mathematics",
+ "caption_hook": "5 percentage shortcuts that save time in the PPSC Maths section. Save this reel and try them on your next mock test. ➗",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#PPSCMaths",
+  "#MathsTricks",
+  "#GeneralKnowledge"
+ ],
+ "frames": [
+  {
+   "kicker": "PPSC MATHS",
+   "head": "5 percentage shortcuts that save you time",
+   "size": 96,
+   "dur": 4
+  },
+  {
+   "kicker": "SHORTCUT 1",
+   "head": "x% of y = y% of x",
+   "body": "8% of 50 looks hard.\n50% of 8 is easy.",
+   "note": "Answer: 4",
+   "dur": 7
+  },
+  {
+   "kicker": "SHORTCUT 2",
+   "head": "10% = move the decimal one place left",
+   "body": "10% of 450 = 45\n5% = half of that = 22.5",
+   "dur": 7
+  },
+  {
+   "kicker": "SHORTCUT 3",
+   "head": "Two changes in a row:\na + b + ab/100",
+   "body": "Price up 20%, then up 10%:\n20 + 10 + (20×10)/100",
+   "note": "= 32% increase",
+   "dur": 8
+  },
+  {
+   "kicker": "SHORTCUT 4",
+   "head": "Up x%, then down x%:\nloss of x²/100 %",
+   "body": "Up 10%, then down 10%:\n10²/100",
+   "note": "= 1% loss",
+   "dur": 8,
+   "size": 78
+  },
+  {
+   "kicker": "SHORTCUT 5",
+   "head": "A is x% more than B?\nB is less than A by\nx/(100+x) × 100%",
+   "body": "A is 25% more than B:\n25/125 × 100",
+   "note": "= B is 20% less",
+   "size": 72,
+   "dur": 8
+  },
+  {
+   "head": "Follow @ilmistaed for daily PPSC MCQs",
+   "body": "Free PPSC mock test: link in bio",
+   "size": 88,
+   "dur": 4
+  }
+ ]
+}
