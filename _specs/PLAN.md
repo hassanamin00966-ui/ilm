@@ -18,7 +18,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 ## Calendar
 | Date | Format | Topic | Status |
 |---|---|---|---|
-| 9 Dec | Carousel | Lahore Resolution 1940 | scheduled |
+| 9 Dec | Carousel | Lahore Resolution 1940 | sent |
 | 14 Dec | Carousel | Pakistan Movement 1906-1947 | scheduled |
 | 15 Dec | Reel | Current affairs: this week (make on 13-14 Dec) | todo |
 | 16 Dec | Carousel | Rivers of Pakistan | scheduled |
@@ -28,8 +28,8 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 20 Dec | Carousel | Weekly Test 1 (mixed) | scheduled |
 | 21 Dec | Carousel | Objectives Resolution & constitutions | scheduled |
 | 22 Dec | Reel | Current affairs: this week | todo |
-| 23 Dec | Carousel | Everyday Science: vitamins & deficiency diseases | todo |
-| 24 Dec | Carousel | Islamic Studies: Ghazwat (Badr, Uhud, Khandaq) | todo |
+| 23 Dec | Carousel | Everyday Science: vitamins & deficiency diseases | scheduled |
+| 24 Dec | Carousel | Islamic Studies: Ghazwat (Badr, Uhud, Khandaq) | scheduled |
 | 25 Dec | Carousel | Special: Quaid-e-Azam's life | todo |
 | 26 Dec | Reel | Computer: MS Office shortcut keys | todo |
 | 27 Dec | Carousel | Weekly Test 2 (mixed) | todo |

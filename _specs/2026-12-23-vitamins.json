@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Everyday Science • Vitamins",
+ "title": "Vitamins & Deficiency Diseases",
+ "topic": "Vitamins and deficiency diseases",
+ "area": "Everyday Science",
+ "caption_hook": "10 PPSC MCQs on vitamins and deficiency diseases. Can you get 8/10? 🧪",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#EverydayScience",
+  "#Vitamins",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "Night blindness is caused by a lack of:",
+   "o": [
+    "Vitamin C",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 1,
+   "why": "Vitamin A keeps the retina working in dim light."
+  },
+  {
+   "q": "Scurvy is caused by a lack of:",
+   "o": [
+    "Vitamin B1",
+    "Vitamin E",
+    "Vitamin C",
+    "Vitamin A"
+   ],
+   "a": 2,
+   "why": "Symptoms include bleeding gums."
+  },
+  {
+   "q": "Rickets in children is caused by a lack of:",
+   "o": [
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12"
+   ],
+   "a": 0,
+   "why": "Bones stay soft without vitamin D."
+  },
+  {
+   "q": "Beriberi is caused by a lack of:",
+   "o": [
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin B1 (Thiamine)"
+   ],
+   "a": 3,
+   "why": "It affects nerves and the heart."
+  },
+  {
+   "q": "Which vitamin helps blood to clot?",
+   "o": [
+    "Vitamin A",
+    "Vitamin K",
+    "Vitamin C",
+    "Vitamin E"
+   ],
+   "a": 1,
+   "why": "Lack of it causes excess bleeding."
+  },
+  {
+   "q": "Pellagra is caused by a lack of:",
+   "o": [
+    "Vitamin B3 (Niacin)",
+    "Vitamin B1",
+    "Vitamin A",
+    "Vitamin D"
+   ],
+   "a": 0,
+   "why": "Known for the 3 Ds: dermatitis, diarrhoea, dementia."
+  },
+  {
+   "q": "The chemical name of Vitamin C is:",
+   "o": [
+    "Retinol",
+    "Calciferol",
+    "Ascorbic acid",
+    "Tocopherol"
+   ],
+   "a": 2,
+   "why": "Citrus fruits are a rich source."
+  },
+  {
+   "q": "Pernicious anaemia is linked to a lack of:",
+   "o": [
+    "Vitamin B6",
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12"
+   ],
+   "a": 3,
+   "why": "B12 is needed to make red blood cells."
+  },
+  {
+   "q": "Which vitamins are fat-soluble?",
+   "o": [
+    "B and C",
+    "A, D, E and K",
+    "A, B and C",
+    "C, D and K"
+   ],
+   "a": 1,
+   "why": "B and C are water-soluble."
+  },
+  {
+   "q": "Vitamin E is also called:",
+   "o": [
+    "Tocopherol",
+    "Retinol",
+    "Thiamine",
+    "Riboflavin"
+   ],
+   "a": 0,
+   "why": "Often called the anti-sterility vitamin."
+  }
+ ]
+}

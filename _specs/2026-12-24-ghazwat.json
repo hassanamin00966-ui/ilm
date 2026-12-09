@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Islamic Studies • Ghazwat",
+ "title": "Ghazwat: Badr, Uhud, Khandaq",
+ "topic": "Ghazwat (Badr, Uhud, Khandaq and more)",
+ "area": "Islamic Studies",
+ "caption_hook": "10 PPSC MCQs on the Ghazwat of the Prophet ﷺ. Can you get 8/10? ⚔️",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#IslamicStudies",
+  "#IslamicHistory",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "The first battle in the history of Islam was:",
+   "o": [
+    "Ghazwa-e-Uhud",
+    "Ghazwa-e-Khandaq",
+    "Ghazwa-e-Badr",
+    "Ghazwa-e-Tabuk"
+   ],
+   "a": 2,
+   "why": "Fought near the wells of Badr."
+  },
+  {
+   "q": "Ghazwa-e-Badr was fought in:",
+   "o": [
+    "2 AH",
+    "1 AH",
+    "3 AH",
+    "5 AH"
+   ],
+   "a": 0,
+   "why": "The second year after the Hijrah."
+  },
+  {
+   "q": "How many Muslims fought at Badr?",
+   "o": [
+    "700",
+    "313",
+    "1,000",
+    "1,400"
+   ],
+   "a": 1,
+   "why": "They faced about 1,000 Quraysh."
+  },
+  {
+   "q": "Ghazwa-e-Badr took place in the month of:",
+   "o": [
+    "Muharram",
+    "Shawwal",
+    "Rajab",
+    "Ramadan"
+   ],
+   "a": 3,
+   "why": "17 Ramadan, 2 AH."
+  },
+  {
+   "q": "Ghazwa-e-Uhud was fought in:",
+   "o": [
+    "2 AH",
+    "4 AH",
+    "3 AH",
+    "6 AH"
+   ],
+   "a": 2,
+   "why": "Near Mount Uhud, north of Madinah."
+  },
+  {
+   "q": "Hazrat Hamza (RA) was martyred in:",
+   "o": [
+    "Ghazwa-e-Uhud",
+    "Ghazwa-e-Badr",
+    "Ghazwa-e-Khandaq",
+    "Ghazwa-e-Hunain"
+   ],
+   "a": 0,
+   "why": "He is called Sayyid-ush-Shuhada."
+  },
+  {
+   "q": "Ghazwa-e-Khandaq is also called the Battle of:",
+   "o": [
+    "Yarmouk",
+    "Ahzab (Confederates)",
+    "Mu'tah",
+    "Qadisiyyah"
+   ],
+   "a": 1,
+   "why": "Several tribes joined against Madinah."
+  },
+  {
+   "q": "Who suggested digging the trench at Khandaq?",
+   "o": [
+    "Hazrat Ali (RA)",
+    "Hazrat Umar (RA)",
+    "Hazrat Abu Bakr (RA)",
+    "Hazrat Salman Farsi (RA)"
+   ],
+   "a": 3,
+   "why": "A Persian defence method."
+  },
+  {
+   "q": "Ghazwa-e-Khandaq was fought in:",
+   "o": [
+    "3 AH",
+    "5 AH",
+    "7 AH",
+    "8 AH"
+   ],
+   "a": 1,
+   "why": "The siege lasted about a month."
+  },
+  {
+   "q": "The last Ghazwa of the Prophet ﷺ was:",
+   "o": [
+    "Ghazwa-e-Hunain",
+    "Ghazwa-e-Khaybar",
+    "Ghazwa-e-Tabuk",
+    "Ghazwa-e-Badr"
+   ],
+   "a": 2,
+   "why": "Took place in 9 AH."
+  }
+ ]
+}
