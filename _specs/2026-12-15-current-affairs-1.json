@@ -1,0 +1,68 @@
+{
+ "type": "reel",
+ "label": "Current Affairs • This Week",
+ "topic": "Current affairs of the week",
+ "area": "Current Affairs",
+ "caption_hook": "5 current-affairs facts from this week that could show up in your PPSC paper. Save this reel for revision. 📰\n\nIMF tranche, polio drive, NADRA going online, the oldest Briton ever, and a football record.",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#CurrentAffairs",
+  "#PakistanNews",
+  "#GeneralKnowledge"
+ ],
+ "frames": [
+  {
+   "kicker": "CURRENT AFFAIRS",
+   "head": "5 facts from this week for your PPSC paper",
+   "size": 96,
+   "dur": 4
+  },
+  {
+   "kicker": "1 • ECONOMY",
+   "head": "IMF approves about $1.2 billion for Pakistan",
+   "body": "After the 4th EFF review and 3rd RSF review.\nNearly $6 billion disbursed so far.",
+   "note": "EFF = Extended Fund Facility",
+   "size": 80,
+   "dur": 8
+  },
+  {
+   "kicker": "2 • HEALTH",
+   "head": "Nationwide anti-polio campaign",
+   "body": "Target: over 45 million children\nin 167 districts.",
+   "note": "Pakistan is one of 2 polio-endemic countries",
+   "size": 84,
+   "dur": 7
+  },
+  {
+   "kicker": "3 • GOVERNANCE",
+   "head": "NADRA & passport services abroad go online",
+   "body": "Routine services at overseas desks\nmove online from 1 January.",
+   "note": "Announced by Interior Minister Mohsin Naqvi",
+   "size": 80,
+   "dur": 7
+  },
+  {
+   "kicker": "4 • WORLD",
+   "head": "Ethel Caterham dies aged 117",
+   "body": "The longest-lived British person ever recorded.",
+   "note": "10th-oldest person in recorded history",
+   "size": 84,
+   "dur": 7
+  },
+  {
+   "kicker": "5 • SPORTS",
+   "head": "Hugo Lloris retires from football",
+   "body": "Former France goalkeeper, aged 39.",
+   "note": "Record 121 matches as France captain",
+   "size": 84,
+   "dur": 7
+  },
+  {
+   "head": "Follow @ilmistaed for daily PPSC MCQs",
+   "body": "Free PPSC mock test: link in bio",
+   "size": 88,
+   "dur": 4
+  }
+ ]
+}
