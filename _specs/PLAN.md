@@ -19,7 +19,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | Date | Format | Topic | Status |
 |---|---|---|---|
 | 9 Dec | Carousel | Lahore Resolution 1940 | sent |
-| 14 Dec | Carousel | Pakistan Movement 1906-1947 | scheduled |
+| 14 Dec | Carousel | Pakistan Movement 1906-1947 | sent |
 | 15 Dec | Reel | Current affairs: this week (make on 13-14 Dec) | scheduled |
 | 16 Dec | Carousel | Rivers of Pakistan | scheduled |
 | 17 Dec | Carousel | Khulafa-e-Rashideen | scheduled |
