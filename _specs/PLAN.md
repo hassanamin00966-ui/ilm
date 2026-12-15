@@ -20,7 +20,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 |---|---|---|---|
 | 9 Dec | Carousel | Lahore Resolution 1940 | sent |
 | 14 Dec | Carousel | Pakistan Movement 1906-1947 | sent |
-| 15 Dec | Reel | Current affairs: this week (make on 13-14 Dec) | scheduled |
+| 15 Dec | Reel | Current affairs: this week (make on 13-14 Dec) | sent |
 | 16 Dec | Carousel | Rivers of Pakistan | scheduled |
 | 17 Dec | Carousel | Khulafa-e-Rashideen | scheduled |
 | 18 Dec | Carousel | 10 English idioms | scheduled |
@@ -30,7 +30,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 22 Dec | Reel | Current affairs: this week | todo |
 | 23 Dec | Carousel | Everyday Science: vitamins & deficiency diseases | scheduled |
 | 24 Dec | Carousel | Islamic Studies: Ghazwat (Badr, Uhud, Khandaq) | scheduled |
-| 25 Dec | Carousel | Special: Quaid-e-Azam's life | todo |
+| 25 Dec | Carousel | Special: Quaid-e-Azam's life | scheduled |
 | 26 Dec | Reel | Computer: MS Office shortcut keys | todo |
 | 27 Dec | Carousel | Weekly Test 2 (mixed) | todo |
 | 28 Dec | Carousel | Indus Waters Treaty 1960 & Simla Agreement 1972 | todo |

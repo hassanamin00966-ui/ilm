@@ -1,0 +1,127 @@
+{
+ "type": "carousel",
+ "label": "Special • Quaid-e-Azam's Life",
+ "title": "Quaid-e-Azam's Life",
+ "topic": "Life of Quaid-e-Azam Muhammad Ali Jinnah",
+ "area": "Pakistan Studies",
+ "caption_hook": "10 PPSC MCQs on the life of Quaid-e-Azam Muhammad Ali Jinnah. Can you get 8/10? 🇵🇰",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#PakistanStudies",
+  "#QuaidEAzam",
+  "#GeneralKnowledge"
+ ],
+ "questions": [
+  {
+   "q": "Quaid-e-Azam was born in the year:",
+   "o": [
+    "1876",
+    "1877",
+    "1873",
+    "1881"
+   ],
+   "a": 0,
+   "why": "Born on 25 December 1876."
+  },
+  {
+   "q": "Quaid-e-Azam was born in:",
+   "o": [
+    "Lahore",
+    "Bombay",
+    "Karachi",
+    "Ziarat"
+   ],
+   "a": 2,
+   "why": "At Wazir Mansion, Karachi."
+  },
+  {
+   "q": "Quaid-e-Azam's father's name was:",
+   "o": [
+    "Jinnah Poonja",
+    "Mian Muhammad",
+    "Ahmad Jinnah",
+    "Ali Poonja"
+   ],
+   "a": 0,
+   "why": "A merchant of Karachi."
+  },
+  {
+   "q": "He was called to the bar from:",
+   "o": [
+    "Gray's Inn",
+    "Lincoln's Inn",
+    "Middle Temple",
+    "Inner Temple"
+   ],
+   "a": 1,
+   "why": "He studied law in London."
+  },
+  {
+   "q": "Quaid-e-Azam joined the All-India Muslim League in:",
+   "o": [
+    "1906",
+    "1916",
+    "1920",
+    "1913"
+   ],
+   "a": 3,
+   "why": "He also remained in Congress until 1920."
+  },
+  {
+   "q": "Who called him the 'Ambassador of Hindu-Muslim Unity'?",
+   "o": [
+    "Gandhi",
+    "Sarojini Naidu",
+    "Allama Iqbal",
+    "Gokhale"
+   ],
+   "a": 1,
+   "why": "After his role in the 1916 Lucknow Pact."
+  },
+  {
+   "q": "Quaid-e-Azam's famous motto is:",
+   "o": [
+    "Faith, Hope, Work",
+    "Work, Work, Work",
+    "Unity, Faith, Discipline",
+    "Peace, Unity, Progress"
+   ],
+   "a": 2,
+   "why": "Pakistan's national motto."
+  },
+  {
+   "q": "After independence, Quaid-e-Azam became Pakistan's first:",
+   "o": [
+    "Governor-General",
+    "Prime Minister",
+    "President",
+    "Chief Justice"
+   ],
+   "a": 0,
+   "why": "Liaquat Ali Khan became the first PM."
+  },
+  {
+   "q": "Quaid-e-Azam died in the year:",
+   "o": [
+    "1949",
+    "1947",
+    "1950",
+    "1948"
+   ],
+   "a": 3,
+   "why": "He passed away on 11 September 1948."
+  },
+  {
+   "q": "Quaid-e-Azam is buried in:",
+   "o": [
+    "Lahore",
+    "Karachi",
+    "Ziarat",
+    "Islamabad"
+   ],
+   "a": 1,
+   "why": "At Mazar-e-Quaid."
+  }
+ ]
+}
