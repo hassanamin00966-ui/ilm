@@ -1,0 +1,20 @@
+{
+ "type": "reel",
+ "label": "Computer • MS Office Shortcuts",
+ "topic": "MS Office shortcut keys",
+ "area": "Computer Skills",
+ "caption_hook": "8 MS Office shortcut keys that PPSC loves to ask. Save this reel and test yourself before your paper. 💻",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#ComputerMCQs", "#MSOffice", "#GeneralKnowledge"],
+ "frames": [
+  {"kicker": "PPSC COMPUTER", "head": "8 MS Office shortcut keys PPSC loves to ask", "size": 92, "dur": 4},
+  {"kicker": "SHORTCUT 1", "head": "Ctrl + Z", "body": "Undo your last action", "note": "Redo = Ctrl + Y", "size": 120, "dur": 5},
+  {"kicker": "SHORTCUT 2", "head": "Ctrl + S", "body": "Save the document", "note": "Save As = F12 (in Word)", "size": 120, "dur": 5},
+  {"kicker": "SHORTCUT 3", "head": "Ctrl + P", "body": "Print", "note": "Print Preview = Ctrl + F2", "size": 120, "dur": 5},
+  {"kicker": "SHORTCUT 4", "head": "Ctrl + E / L / R / J", "body": "Centre / Left / Right / Justify\nalign text in Word", "size": 92, "dur": 7},
+  {"kicker": "SHORTCUT 5", "head": "Ctrl + B / I / U", "body": "Bold / Italic / Underline", "size": 104, "dur": 5},
+  {"kicker": "SHORTCUT 6", "head": "F7", "body": "Spelling & Grammar check", "size": 130, "dur": 5},
+  {"kicker": "SHORTCUT 7", "head": "F5", "body": "Start a PowerPoint slide show\nfrom the first slide", "note": "Shift + F5 = from current slide", "size": 130, "dur": 6},
+  {"kicker": "SHORTCUT 8", "head": "Alt + =", "body": "AutoSum in Excel", "note": "F2 = edit the active cell", "size": 120, "dur": 6},
+  {"head": "Follow @ilmistaed for daily PPSC MCQs", "body": "Free PPSC mock test: link in bio", "size": 88, "dur": 4}
+ ]
+}
