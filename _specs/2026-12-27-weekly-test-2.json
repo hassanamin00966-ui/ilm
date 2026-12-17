@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Weekly Test No. 2 • Mixed MCQs", "title": "Weekly Test No. 2", "tag": "10 MIXED MCQs", "hook": "How much did you revise?",
+ "topic": "Mixed revision: Pak Studies, Islamic Studies, Science, Computer, English", "area": "Mixed",
+ "caption_hook": "Weekly Test No. 2: 10 mixed PPSC MCQs from this week's topics. Can you get 8/10? 📝\n\nWant a full-length practice paper? Take our free PPSC mock test (link in bio).",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#MockTest", "#OnePaperMCQs", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "The Objectives Resolution was passed in:", "o": ["1947", "1949", "1950", "1956"], "a": 1, "why": "Moved by Liaquat Ali Khan on 12 March 1949."},
+  {"q": "Pakistan's first constitution came into force on:", "o": ["14 Aug 1947", "23 Mar 1956", "8 Jun 1962", "14 Aug 1973"], "a": 1, "why": "It declared Pakistan an Islamic Republic."},
+  {"q": "The Battle of Badr was fought in:", "o": ["1 AH", "2 AH", "3 AH", "5 AH"], "a": 1, "why": "17 Ramadan, 2 AH, with 313 Muslims."},
+  {"q": "Digging the trench at Khandaq was suggested by:", "o": ["Hazrat Abu Bakr (RA)", "Hazrat Umar (RA)", "Hazrat Salman Farsi (RA)", "Hazrat Ali (RA)"], "a": 2, "why": "The Battle of the Trench was in 5 AH."},
+  {"q": "Deficiency of Vitamin C causes:", "o": ["Rickets", "Scurvy", "Beriberi", "Night blindness"], "a": 1, "why": "Rickets: D. Beriberi: B1. Night blindness: A."},
+  {"q": "Quaid-e-Azam was born in the year:", "o": ["1874", "1876", "1878", "1880"], "a": 1, "why": "25 December 1876, at Wazir Mansion, Karachi."},
+  {"q": "Quaid-e-Azam joined the All-India Muslim League in:", "o": ["1906", "1913", "1916", "1920"], "a": 1, "why": "He stayed a Congress member until 1920."},
+  {"q": "In MS Office, the shortcut for Undo is:", "o": ["Ctrl + Y", "Ctrl + Z", "Ctrl + U", "Ctrl + X"], "a": 1, "why": "Ctrl + Y redoes; Ctrl + X cuts."},
+  {"q": "Tarbela Dam is built on the river:", "o": ["Jhelum", "Chenab", "Indus", "Ravi"], "a": 2, "why": "Mangla Dam is on the Jhelum."},
+  {"q": "\"A blessing in disguise\" means:", "o": ["A hidden curse", "Good that first looked bad", "A religious gift", "A secret plan"], "a": 1, "why": "A setback that turns out well."}
+ ]}

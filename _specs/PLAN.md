@@ -22,7 +22,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 14 Dec | Carousel | Pakistan Movement 1906-1947 | sent |
 | 15 Dec | Reel | Current affairs: this week (make on 13-14 Dec) | sent |
 | 16 Dec | Carousel | Rivers of Pakistan | sent |
-| 17 Dec | Carousel | Khulafa-e-Rashideen | scheduled |
+| 17 Dec | Carousel | Khulafa-e-Rashideen | sent |
 | 18 Dec | Carousel | 10 English idioms | scheduled |
 | 19 Dec | Reel | Percentage shortcuts | scheduled |
 | 20 Dec | Carousel | Weekly Test 1 (mixed) | scheduled |
@@ -32,7 +32,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 24 Dec | Carousel | Islamic Studies: Ghazwat (Badr, Uhud, Khandaq) | scheduled |
 | 25 Dec | Carousel | Special: Quaid-e-Azam's life | scheduled |
 | 26 Dec | Reel | Computer: MS Office shortcut keys | scheduled |
-| 27 Dec | Carousel | Weekly Test 2 (mixed) | todo |
+| 27 Dec | Carousel | Weekly Test 2 (mixed) | scheduled |
 | 28 Dec | Carousel | Indus Waters Treaty 1960 & Simla Agreement 1972 | todo |
 | 29 Dec | Reel | 2026 year in review: top exam-relevant events | todo |
 | 30 Dec | Carousel | Geography: highest peaks & mountain passes | todo |
