@@ -1,0 +1,68 @@
+{
+ "type": "reel",
+ "label": "Current Affairs • 2026 in Review",
+ "topic": "2026 year in review",
+ "area": "Current Affairs",
+ "caption_hook": "2026 in review: 5 big events of the year that could show up in your PPSC paper. Save this reel for revision. 🗓️\n\nFIFA World Cup, T20 World Cup, PSL 11, Pakistan's 5G auction and the Glasgow Commonwealth Games.",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#CurrentAffairs",
+  "#YearInReview",
+  "#GeneralKnowledge"
+ ],
+ "frames": [
+  {
+   "kicker": "2026 IN REVIEW",
+   "head": "5 big events of 2026 for your PPSC paper",
+   "size": 96,
+   "dur": 4
+  },
+  {
+   "kicker": "1 • FOOTBALL",
+   "head": "Spain win the FIFA World Cup 2026",
+   "body": "Beat Argentina 1-0 after extra time\nat MetLife Stadium, New Jersey.",
+   "note": "Spain's 2nd title, after 2010",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "kicker": "2 • CRICKET",
+   "head": "India win the T20 World Cup 2026",
+   "body": "Beat New Zealand by 96 runs\nin the final at Ahmedabad.",
+   "note": "First team to win 3 T20 World Cups",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "kicker": "3 • PSL 11",
+   "head": "Peshawar Zalmi win the PSL",
+   "body": "Beat Hyderabad Kingsmen by\n5 wickets in the final in Lahore.",
+   "note": "Zalmi's 2nd title, after 2017",
+   "size": 84,
+   "dur": 7
+  },
+  {
+   "kicker": "4 • TECHNOLOGY",
+   "head": "Pakistan's 5G auction raises $507 million",
+   "body": "480 MHz sold by the PTA.\nJazz bought the largest share.",
+   "note": "PTA = Pakistan Telecommunication Authority",
+   "size": 80,
+   "dur": 8
+  },
+  {
+   "kicker": "5 • COMMONWEALTH GAMES",
+   "head": "Glasgow hosts the 2026 Games",
+   "body": "Javelin gold: Rumesh Pathirage\n(Sri Lanka). Silver: Neeraj Chopra.",
+   "note": "2022 champion Arshad Nadeem finished 9th",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "head": "Follow @ilmistaed for daily PPSC MCQs",
+   "body": "Free PPSC mock test: link in bio",
+   "size": 88,
+   "dur": 4
+  }
+ ]
+}

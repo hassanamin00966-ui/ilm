@@ -24,7 +24,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 16 Dec | Carousel | Rivers of Pakistan | sent |
 | 17 Dec | Carousel | Khulafa-e-Rashideen | sent |
 | 18 Dec | Carousel | 10 English idioms | sent |
-| 19 Dec | Reel | Percentage shortcuts | scheduled |
+| 19 Dec | Reel | Percentage shortcuts | sent |
 | 20 Dec | Carousel | Weekly Test 1 (mixed) | scheduled |
 | 21 Dec | Carousel | Objectives Resolution & constitutions | scheduled |
 | 22 Dec | Reel | Current affairs: this week | todo |
@@ -34,7 +34,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 26 Dec | Reel | Computer: MS Office shortcut keys | scheduled |
 | 27 Dec | Carousel | Weekly Test 2 (mixed) | scheduled |
 | 28 Dec | Carousel | Indus Waters Treaty 1960 & Simla Agreement 1972 | scheduled |
-| 29 Dec | Reel | 2026 year in review: top exam-relevant events | todo |
+| 29 Dec | Reel | 2026 year in review: top exam-relevant events | scheduled |
 | 30 Dec | Carousel | Geography: highest peaks & mountain passes | todo |
 | 31 Dec | Carousel | Islamic Studies: facts about the Holy Quran | todo |
 | 1 Jan | Carousel | Urdu: famous poets & their titles | todo |
