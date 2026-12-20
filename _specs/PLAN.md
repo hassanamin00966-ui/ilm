@@ -25,9 +25,9 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 17 Dec | Carousel | Khulafa-e-Rashideen | sent |
 | 18 Dec | Carousel | 10 English idioms | sent |
 | 19 Dec | Reel | Percentage shortcuts | sent |
-| 20 Dec | Carousel | Weekly Test 1 (mixed) | scheduled |
+| 20 Dec | Carousel | Weekly Test 1 (mixed) | sent |
 | 21 Dec | Carousel | Objectives Resolution & constitutions | scheduled |
-| 22 Dec | Reel | Current affairs: this week | todo |
+| 22 Dec | Reel | Current affairs: this week | scheduled |
 | 23 Dec | Carousel | Everyday Science: vitamins & deficiency diseases | scheduled |
 | 24 Dec | Carousel | Islamic Studies: Ghazwat (Badr, Uhud, Khandaq) | scheduled |
 | 25 Dec | Carousel | Special: Quaid-e-Azam's life | scheduled |

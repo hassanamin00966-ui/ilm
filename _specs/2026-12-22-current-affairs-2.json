@@ -1,0 +1,68 @@
+{
+ "type": "reel",
+ "label": "Current Affairs • This Week",
+ "topic": "Current affairs of the week",
+ "area": "Current Affairs",
+ "caption_hook": "5 current-affairs facts from this week that could show up in your PPSC paper. Save this reel for revision. 📰\n\nSBP policy rate, the EU–India trade deal, the race for the next UN chief, aid for terrorism victims, and a football title.",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#CurrentAffairs",
+  "#PakistanNews",
+  "#GeneralKnowledge"
+ ],
+ "frames": [
+  {
+   "kicker": "CURRENT AFFAIRS",
+   "head": "5 facts from this week for your PPSC paper",
+   "size": 96,
+   "dur": 4
+  },
+  {
+   "kicker": "1 • ECONOMY",
+   "head": "SBP keeps the policy rate at 12%",
+   "body": "Its last policy meeting of 2026.\nNovember inflation: 9.7%.",
+   "note": "SBP = State Bank of Pakistan",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "kicker": "2 • TRADE",
+   "head": "EU and India sign a free trade deal",
+   "body": "Signed in Brussels.\nA market of about 2 billion people.",
+   "note": "India to free 96.6% of EU imports by 2032",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "kicker": "3 • UNITED NATIONS",
+   "head": "No pick yet for the next UN chief",
+   "body": "Security Council failed at its\n11th straw poll.",
+   "note": "Guterres's term ends on 31 December",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "kicker": "4 • PAKISTAN",
+   "head": "Rs5 million for heirs of terrorism victims",
+   "body": "Approved by the federal cabinet\nunder a new 2026 aid policy.",
+   "note": "Rs3 million for permanent disability",
+   "size": 80,
+   "dur": 8
+  },
+  {
+   "kicker": "5 • SPORTS",
+   "head": "PSG retain the FIFA Intercontinental Cup",
+   "body": "Beat Mamelodi Sundowns 2-0\nin the final in Qatar.",
+   "note": "Sundowns are from South Africa",
+   "size": 80,
+   "dur": 7
+  },
+  {
+   "head": "Follow @ilmistaed for daily PPSC MCQs",
+   "body": "Free PPSC mock test: link in bio",
+   "size": 88,
+   "dur": 4
+  }
+ ]
+}
