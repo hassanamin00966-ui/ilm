@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Geography • Peaks & Passes", "title": "Highest Peaks & Mountain Passes", "tag": "10 PPSC MCQs",
+ "topic": "Highest peaks and mountain passes of Pakistan", "area": "Geography",
+ "caption_hook": "10 PPSC MCQs on Pakistan's highest peaks and mountain passes. Can you get 8/10? 🏔️",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#PakistanGeography", "#K2", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "The highest peak in Pakistan is:", "o": ["Nanga Parbat", "K2", "Tirich Mir", "Broad Peak"], "a": 1, "why": "8,611 m, in the Karakoram Range."},
+  {"q": "K2 is also called:", "o": ["Mount Everest", "Mount Godwin-Austen", "Rakaposhi", "Masherbrum"], "a": 1, "why": "Named after surveyor H. H. Godwin-Austen."},
+  {"q": "Nanga Parbat is also known as the:", "o": ["Killer Mountain", "Roof of the World", "Mountain of Light", "Silver Peak"], "a": 0, "why": "8,126 m, the world's 9th-highest peak."},
+  {"q": "The highest peak of the Hindu Kush is:", "o": ["K2", "Tirich Mir", "Nanga Parbat", "Rakaposhi"], "a": 1, "why": "7,708 m, in Chitral."},
+  {"q": "The Khyber Pass links Pakistan with:", "o": ["China", "Afghanistan", "Iran", "India"], "a": 1, "why": "Torkham is the border crossing."},
+  {"q": "The Khunjerab Pass links Pakistan with:", "o": ["China", "Afghanistan", "Tajikistan", "India"], "a": 0, "why": "Highest point of the Karakoram Highway."},
+  {"q": "The Lowari Pass links Chitral with:", "o": ["Gilgit", "Dir", "Swat", "Kalam"], "a": 1, "why": "The Lowari Tunnel now bypasses it."},
+  {"q": "The Bolan Pass is in:", "o": ["Khyber Pakhtunkhwa", "Balochistan", "Gilgit-Baltistan", "Sindh"], "a": 1, "why": "It links Sibi with Quetta."},
+  {"q": "The Babusar Pass links the Kaghan Valley with:", "o": ["Skardu", "Chilas", "Hunza", "Chitral"], "a": 1, "why": "It sits at the top of the Kaghan Valley."},
+  {"q": "Mount Everest lies on the border of Nepal and:", "o": ["India", "China", "Bhutan", "Pakistan"], "a": 1, "why": "8,849 m, the highest peak on Earth."}
+ ]}
