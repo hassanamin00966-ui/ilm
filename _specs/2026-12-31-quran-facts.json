@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Islamic Studies • The Holy Quran", "title": "Facts About the Holy Quran", "tag": "10 PPSC MCQs",
+ "topic": "Facts about the Holy Quran", "area": "Islamic Studies",
+ "caption_hook": "10 PPSC MCQs on facts about the Holy Quran. Can you get 8/10? 📖",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#IslamicStudies", "#HolyQuran", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "How many surahs are in the Holy Quran?", "o": ["112", "113", "114", "116"], "a": 2, "why": "From Al-Fatiha to An-Nas."},
+  {"q": "The Holy Quran is divided into how many paras?", "o": ["20", "25", "30", "40"], "a": 2, "why": "Each para is also called a juz."},
+  {"q": "The longest surah of the Quran is:", "o": ["Al-Imran", "Al-Baqarah", "An-Nisa", "Yaseen"], "a": 1, "why": "It has 286 ayat."},
+  {"q": "The shortest surah of the Quran is:", "o": ["Al-Ikhlas", "An-Nas", "Al-Kauthar", "Al-Asr"], "a": 2, "why": "It has only 3 ayat."},
+  {"q": "Which surah does not begin with Bismillah?", "o": ["At-Tawbah", "Al-Anfal", "Yunus", "Hud"], "a": 0, "why": "It is also called Surah Bara'at."},
+  {"q": "Bismillah appears twice in Surah:", "o": ["An-Nahl", "An-Naml", "Al-Kahf", "Maryam"], "a": 1, "why": "At its start and in ayah 30."},
+  {"q": "The first revelation came from Surah:", "o": ["Al-Fatiha", "Al-Muddaththir", "Al-Alaq", "Al-Qalam"], "a": 2, "why": "Revealed in the Cave of Hira."},
+  {"q": "Which surah is called the heart of the Quran?", "o": ["Ar-Rahman", "Yaseen", "Al-Mulk", "Al-Fatiha"], "a": 1, "why": "Surah Yaseen is surah number 36."},
+  {"q": "The Quran was first compiled as a book under:", "o": ["Hazrat Abu Bakr (RA)", "Hazrat Umar (RA)", "Hazrat Usman (RA)", "Hazrat Ali (RA)"], "a": 0, "why": "Hazrat Usman (RA) later made standard copies."},
+  {"q": "How many sajdahs of recitation are in the Quran?", "o": ["10", "12", "14", "16"], "a": 2, "why": "This is the count used in Pakistan."}
+ ]}
