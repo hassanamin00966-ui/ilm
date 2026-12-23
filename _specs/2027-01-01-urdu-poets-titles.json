@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Urdu • Poets & Their Titles", "title": "Urdu Poets & Their Titles", "tag": "10 PPSC MCQs",
+ "topic": "Famous Urdu poets and their titles", "area": "Urdu",
+ "caption_hook": "10 PPSC MCQs on famous Urdu poets and their titles. Can you get 8/10? ✒️",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#UrduAdab", "#UrduPoetry", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "\"Shair-e-Mashriq\" (Poet of the East) is the title of:", "o": ["Mirza Ghalib", "Allama Iqbal", "Faiz Ahmad Faiz", "Altaf Hussain Hali"], "a": 1, "why": "Iqbal is also called Hakeem-ul-Ummat."},
+  {"q": "\"Shair-e-Inqilab\" (Poet of Revolution) is:", "o": ["Faiz Ahmad Faiz", "Josh Malihabadi", "Hafeez Jalandhari", "Akbar Allahabadi"], "a": 1, "why": "Josh Malihabadi's real name: Shabbir Hasan Khan."},
+  {"q": "\"Lisan-ul-Asr\" is the title of:", "o": ["Akbar Allahabadi", "Mir Taqi Mir", "Hasrat Mohani", "Jigar Moradabadi"], "a": 0, "why": "He is famous for satirical poetry."},
+  {"q": "\"Shair-e-Rumaan\" (Poet of Romance) is:", "o": ["Akhtar Shirani", "Ahmad Faraz", "Nasir Kazmi", "Parveen Shakir"], "a": 0, "why": "Known for his romantic nazms."},
+  {"q": "\"Khuda-e-Sukhan\" is the title of:", "o": ["Mirza Ghalib", "Mir Taqi Mir", "Mir Dard", "Zauq"], "a": 1, "why": "A master of the Urdu ghazal."},
+  {"q": "\"Firdausi-e-Islam\" is the title of:", "o": ["Allama Iqbal", "Hafeez Jalandhari", "Hali", "Shibli Nomani"], "a": 1, "why": "He wrote Shahnama-e-Islam."},
+  {"q": "\"Baba-e-Urdu\" is the title of:", "o": ["Sir Syed", "Maulvi Abdul Haq", "Hali", "Deputy Nazir Ahmad"], "a": 1, "why": "He led the Anjuman-e-Taraqqi-e-Urdu."},
+  {"q": "Musaddas-e-Hali is also called:", "o": ["Bang-e-Dra", "Madd-o-Jazr-e-Islam", "Shikwa", "Diwan-e-Hali"], "a": 1, "why": "Written by Altaf Hussain Hali in 1879."},
+  {"q": "Mirza Ghalib's real name was:", "o": ["Asadullah Khan", "Ibrahim Zauq", "Momin Khan", "Muhammad Rafi"], "a": 0, "why": "He used the pen names Asad and Ghalib."},
+  {"q": "Faiz Ahmad Faiz won which award in 1962?", "o": ["Nobel Prize", "Lenin Peace Prize", "Nishan-e-Imtiaz", "Booker Prize"], "a": 1, "why": "Awarded by the Soviet Union."}
+ ]}

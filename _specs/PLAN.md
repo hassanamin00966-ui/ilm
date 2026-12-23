@@ -28,7 +28,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 20 Dec | Carousel | Weekly Test 1 (mixed) | sent |
 | 21 Dec | Carousel | Objectives Resolution & constitutions | sent |
 | 22 Dec | Reel | Current affairs: this week | sent |
-| 23 Dec | Carousel | Everyday Science: vitamins & deficiency diseases | scheduled |
+| 23 Dec | Carousel | Everyday Science: vitamins & deficiency diseases | sent |
 | 24 Dec | Carousel | Islamic Studies: Ghazwat (Badr, Uhud, Khandaq) | scheduled |
 | 25 Dec | Carousel | Special: Quaid-e-Azam's life | scheduled |
 | 26 Dec | Reel | Computer: MS Office shortcut keys | scheduled |
@@ -37,7 +37,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 29 Dec | Reel | 2026 year in review: top exam-relevant events | scheduled |
 | 30 Dec | Carousel | Geography: highest peaks & mountain passes | scheduled |
 | 31 Dec | Carousel | Islamic Studies: facts about the Holy Quran | scheduled |
-| 1 Jan | Carousel | Urdu: famous poets & their titles | todo |
+| 1 Jan | Carousel | Urdu: famous poets & their titles | scheduled |
 | 2 Jan | Reel | Maths: averages & ratios | todo |
 | 3 Jan | Carousel | Weekly Test 3 + PPSC course promo | todo |
 | 4 Jan | Carousel | 18th Amendment: main changes | todo |
