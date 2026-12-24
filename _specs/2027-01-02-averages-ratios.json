@@ -1,0 +1,68 @@
+{
+ "type": "reel",
+ "label": "Maths • Averages & Ratios",
+ "topic": "Averages and ratios shortcuts",
+ "area": "Mathematics",
+ "caption_hook": "5 averages and ratios shortcuts for the PPSC Maths section. Save this reel and try them on your next mock test. ➗",
+ "hashtags": [
+  "#PPSC",
+  "#PPSCMCQs",
+  "#PPSCMaths",
+  "#MathsTricks",
+  "#GeneralKnowledge"
+ ],
+ "frames": [
+  {
+   "kicker": "PPSC MATHS",
+   "head": "5 averages & ratios shortcuts",
+   "size": 96,
+   "dur": 4
+  },
+  {
+   "kicker": "SHORTCUT 1",
+   "head": "Average = Sum ÷ Count",
+   "body": "Marks: 60, 70, 80\n210 ÷ 3",
+   "note": "Average = 70",
+   "size": 84,
+   "dur": 7
+  },
+  {
+   "kicker": "SHORTCUT 2",
+   "head": "Average of 1 to n:\n(n + 1) ÷ 2",
+   "body": "Average of 1 to 99:\n(99 + 1) ÷ 2",
+   "note": "= 50",
+   "size": 80,
+   "dur": 7
+  },
+  {
+   "kicker": "SHORTCUT 3",
+   "head": "New member changes the average",
+   "body": "Average of 10 people is 40.\nOne joins, average becomes 42.\nNew person = 42 + 10 × 2",
+   "note": "= 62",
+   "size": 76,
+   "dur": 9
+  },
+  {
+   "kicker": "SHORTCUT 4",
+   "head": "Split in ratio a : b",
+   "body": "Share 600 in ratio 2 : 3\n600 ÷ 5 = 120 per part",
+   "note": "240 and 360",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "kicker": "SHORTCUT 5",
+   "head": "Combine two ratios",
+   "body": "A : B = 2 : 3 and B : C = 4 : 5\nMake B equal: 8 : 12 : 15",
+   "note": "A : B : C = 8 : 12 : 15",
+   "size": 84,
+   "dur": 8
+  },
+  {
+   "head": "Follow @ilmistaed for daily PPSC MCQs",
+   "body": "Free PPSC mock test: link in bio",
+   "size": 88,
+   "dur": 4
+  }
+ ]
+}
