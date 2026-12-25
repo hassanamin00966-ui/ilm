@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Weekly Test No. 3 • Mixed MCQs", "title": "Weekly Test No. 3", "tag": "10 MIXED MCQs", "hook": "How much did you revise?",
+ "topic": "Mixed revision: Pak Studies, Geography, Islamic Studies, Urdu, Maths, Current Affairs", "area": "Mixed",
+ "caption_hook": "Weekly Test No. 3: 10 mixed PPSC MCQs from this week's topics. Can you get 8/10? 📝\n\nPreparing seriously? Our PPSC preparation resources and free mock test are at the link in bio.",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#MockTest", "#OnePaperMCQs", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "The Indus Waters Treaty was signed in:", "o": ["1958", "1960", "1965", "1972"], "a": 1, "why": "Brokered by the World Bank, in Karachi."},
+  {"q": "Z. A. Bhutto signed the Simla Agreement with:", "o": ["Nehru", "Shastri", "Indira Gandhi", "Morarji Desai"], "a": 2, "why": "Signed on 2 July 1972."},
+  {"q": "The highest peak of the Hindu Kush is:", "o": ["K2", "Tirich Mir", "Nanga Parbat", "Rakaposhi"], "a": 1, "why": "7,708 m, in Chitral."},
+  {"q": "The Khunjerab Pass links Pakistan with:", "o": ["China", "Afghanistan", "Iran", "India"], "a": 0, "why": "On the Karakoram Highway."},
+  {"q": "The longest surah of the Holy Quran is:", "o": ["Al-Imran", "Al-Baqarah", "An-Nisa", "Yaseen"], "a": 1, "why": "It has 286 ayat."},
+  {"q": "Which surah does not begin with Bismillah?", "o": ["At-Tawbah", "Al-Anfal", "Yunus", "Hud"], "a": 0, "why": "Also called Surah Bara'at."},
+  {"q": "\"Lisan-ul-Asr\" is the title of:", "o": ["Akbar Allahabadi", "Mir Taqi Mir", "Josh Malihabadi", "Hali"], "a": 0, "why": "Famous for satirical poetry."},
+  {"q": "The average of the numbers 1 to 99 is:", "o": ["49", "50", "51", "99"], "a": 1, "why": "(99 + 1) ÷ 2 = 50."},
+  {"q": "Spain won the FIFA World Cup 2026 by beating:", "o": ["France", "Brazil", "Argentina", "England"], "a": 2, "why": "1-0 after extra time."},
+  {"q": "India won the T20 World Cup 2026 by beating:", "o": ["Pakistan", "Australia", "New Zealand", "South Africa"], "a": 2, "why": "By 96 runs, at Ahmedabad."}
+ ]}
