@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Pak Studies • 18th Amendment", "title": "The 18th Amendment", "tag": "10 PPSC MCQs",
+ "topic": "18th Amendment to the Constitution of Pakistan", "area": "Pakistan Studies",
+ "caption_hook": "10 PPSC MCQs on the 18th Amendment and its main changes. Can you get 8/10? ⚖️",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#PakistanStudies", "#ConstitutionOfPakistan", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "The 18th Amendment was passed in:", "o": ["2008", "2010", "2012", "2014"], "a": 1, "why": "Signed into law on 19 April 2010."},
+  {"q": "Which President signed the 18th Amendment?", "o": ["Pervez Musharraf", "Asif Ali Zardari", "Mamnoon Hussain", "Arif Alvi"], "a": 1, "why": "Yousaf Raza Gilani was Prime Minister."},
+  {"q": "The reform committee behind it was headed by:", "o": ["Raza Rabbani", "Aitzaz Ahsan", "Farooq Naek", "Babar Awan"], "a": 0, "why": "Committee on Constitutional Reforms."},
+  {"q": "The 18th Amendment renamed NWFP as:", "o": ["Pakhtunistan", "Khyber Pakhtunkhwa", "Sarhad", "Gandhara"], "a": 1, "why": "NWFP = North-West Frontier Province."},
+  {"q": "Which legislative list was abolished?", "o": ["Federal List", "Concurrent List", "Provincial List", "Fourth Schedule"], "a": 1, "why": "Most of its subjects went to provinces."},
+  {"q": "Which presidential power was removed?", "o": ["Article 58(2)(b)", "Article 62", "Article 63A", "Article 25A"], "a": 0, "why": "Power to dissolve the National Assembly."},
+  {"q": "Article 25A gives free education to children aged:", "o": ["5 to 16", "3 to 12", "6 to 14", "5 to 18"], "a": 0, "why": "Free and compulsory education."},
+  {"q": "The Council of Common Interests must meet at least every:", "o": ["30 days", "60 days", "90 days", "180 days"], "a": 2, "why": "Under Article 154."},
+  {"q": "It removed the bar on becoming PM for a:", "o": ["Second term", "Third term", "Fourth term", "Fifth term"], "a": 1, "why": "Musharraf's rules had added that bar."},
+  {"q": "Superior court judges are now nominated by the:", "o": ["Supreme Judicial Council", "Judicial Commission", "Law Commission", "Election Commission"], "a": 1, "why": "Judicial Commission of Pakistan, Article 175A."}
+ ]}
