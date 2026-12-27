@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Everyday Science • Human Body", "title": "The Human Body", "tag": "10 PPSC MCQs",
+ "topic": "The human body", "area": "Everyday Science",
+ "caption_hook": "10 PPSC MCQs on the human body. Can you get 8/10? 🫀",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#EverydayScience", "#HumanBody", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "How many bones are in an adult human body?", "o": ["196", "206", "216", "306"], "a": 1, "why": "A newborn has about 300; some fuse."},
+  {"q": "The largest organ of the human body is the:", "o": ["Liver", "Brain", "Skin", "Lungs"], "a": 2, "why": "The liver is the largest internal organ."},
+  {"q": "The largest gland in the human body is the:", "o": ["Pancreas", "Liver", "Thyroid", "Pituitary"], "a": 1, "why": "It also makes bile."},
+  {"q": "The smallest bone in the human body is the:", "o": ["Stapes", "Femur", "Radius", "Patella"], "a": 0, "why": "It is in the middle ear."},
+  {"q": "The longest bone in the human body is the:", "o": ["Tibia", "Humerus", "Femur", "Fibula"], "a": 2, "why": "The thigh bone."},
+  {"q": "Normal human body temperature is about:", "o": ["35 °C", "37 °C", "39 °C", "40 °C"], "a": 1, "why": "That is 98.6 °F."},
+  {"q": "The universal blood donor group is:", "o": ["A+", "B-", "AB+", "O-"], "a": 3, "why": "AB+ is the universal recipient."},
+  {"q": "Insulin is produced by the:", "o": ["Liver", "Pancreas", "Kidneys", "Stomach"], "a": 1, "why": "Made by its islets of Langerhans."},
+  {"q": "Red blood cells are made in the:", "o": ["Heart", "Liver", "Bone marrow", "Spleen"], "a": 2, "why": "They live for about 120 days."},
+  {"q": "How many chambers does the human heart have?", "o": ["2", "3", "4", "5"], "a": 2, "why": "Two atria and two ventricles."}
+ ]}
