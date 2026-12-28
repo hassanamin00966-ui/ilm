@@ -1,0 +1,16 @@
+{"type": "carousel", "label": "Islamic Studies • Arkan-e-Islam", "title": "Arkan-e-Islam: The 5 Pillars", "tag": "10 PPSC MCQs",
+ "topic": "Arkan-e-Islam (the five pillars of Islam)", "area": "Islamic Studies",
+ "caption_hook": "10 PPSC MCQs on Arkan-e-Islam, the five pillars of Islam. Can you get 8/10? 🕋",
+ "hashtags": ["#PPSC", "#PPSCMCQs", "#IslamicStudies", "#PillarsOfIslam", "#GeneralKnowledge"],
+ "questions": [
+  {"q": "How many pillars (Arkan) of Islam are there?", "o": ["4", "5", "6", "7"], "a": 1, "why": "Shahadah, Salah, Zakat, Sawm and Hajj."},
+  {"q": "The first pillar of Islam is:", "o": ["Salah", "Shahadah (Tauheed)", "Zakat", "Hajj"], "a": 1, "why": "Belief in the oneness of Allah."},
+  {"q": "The five daily prayers were made obligatory on:", "o": ["Hijrah", "Battle of Badr", "Shab-e-Miraj", "Fath-e-Makkah"], "a": 2, "why": "The Night Journey of the Prophet (PBUH)."},
+  {"q": "How many farz rakat are offered in a day?", "o": ["12", "17", "19", "21"], "a": 1, "why": "Fajr 2, Zuhr 4, Asr 4, Maghrib 3, Isha 4."},
+  {"q": "Fasting in Ramadan was made obligatory in:", "o": ["1 AH", "2 AH", "3 AH", "5 AH"], "a": 1, "why": "Surah Al-Baqarah, ayah 183."},
+  {"q": "The rate of Zakat on savings is:", "o": ["1%", "2.5%", "5%", "10%"], "a": 1, "why": "Paid once a full lunar year passes."},
+  {"q": "The Nisab of silver for Zakat is:", "o": ["7.5 tola", "52.5 tola", "40 tola", "100 tola"], "a": 1, "why": "The Nisab of gold is 7.5 tola."},
+  {"q": "Hajj is performed in the Islamic month of:", "o": ["Ramadan", "Shawwal", "Muharram", "Zul-Hijjah"], "a": 3, "why": "The 12th month of the Islamic calendar."},
+  {"q": "Hajj was made obligatory in:", "o": ["2 AH", "5 AH", "9 AH", "10 AH"], "a": 2, "why": "The Farewell Hajj was in 10 AH."},
+  {"q": "The Day of Arafah falls on:", "o": ["8 Zul-Hijjah", "9 Zul-Hijjah", "10 Zul-Hijjah", "12 Zul-Hijjah"], "a": 1, "why": "Staying at Arafat is the key rite of Hajj."}
+ ]}

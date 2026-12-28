@@ -121,6 +121,12 @@ def reel(s):
         for p,dur in files: fh.write(f"file '{p}'\nduration {dur}\n")
         fh.write(f"file '{files[-1][0]}'\n")
     subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',lst,'-f','lavfi','-i','anullsrc=r=44100:cl=stereo','-shortest','-vf','fps=30,format=yuv420p','-c:v','libx264','-preset','medium','-crf','20','-c:a','aac','-b:a','128k','-movflags','+faststart',f'{OUT}/reel.mp4'],check=True)
+# glyph guard: every character drawn on a slide must be in the font
+import string as _s
+_OK=set(_s.printable)|set('•→×÷²³–—°…’‘“”½¼')
+_drawn={k:v for k,v in spec.items() if k not in ('caption_hook','hashtags','topic','area','type')}
+_bad=sorted(set(c for c in __import__('json').dumps(_drawn,ensure_ascii=False) if c not in _OK))
+assert not _bad, f'characters missing from the slide font: {_bad}'
 {'carousel':carousel,'reel':reel}[spec['type']](spec)
 # caption
 tags=' '.join(spec['hashtags']); assert len(spec['hashtags'])==5

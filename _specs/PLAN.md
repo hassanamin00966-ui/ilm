@@ -33,7 +33,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 25 Dec | Carousel | Special: Quaid-e-Azam's life | sent |
 | 26 Dec | Reel | Computer: MS Office shortcut keys | sent |
 | 27 Dec | Carousel | Weekly Test 2 (mixed) | sent |
-| 28 Dec | Carousel | Indus Waters Treaty 1960 & Simla Agreement 1972 | scheduled |
+| 28 Dec | Carousel | Indus Waters Treaty 1960 & Simla Agreement 1972 | sent |
 | 29 Dec | Reel | 2026 year in review: top exam-relevant events | scheduled |
 | 30 Dec | Carousel | Geography: highest peaks & mountain passes | scheduled |
 | 31 Dec | Carousel | Islamic Studies: facts about the Holy Quran | scheduled |
@@ -43,7 +43,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 4 Jan | Carousel | 18th Amendment: main changes | scheduled |
 | 5 Jan | Reel | Current affairs: this week | todo |
 | 6 Jan | Carousel | Everyday Science: the human body | scheduled |
-| 7 Jan | Carousel | Islamic Studies: Arkan-e-Islam | todo |
+| 7 Jan | Carousel | Islamic Studies: Arkan-e-Islam | scheduled |
 | 8 Jan | Carousel | English: synonyms & antonyms | todo |
 | 9 Jan | Reel | Computer: full forms | todo |
 | 10 Jan | Carousel | Weekly Test 4 | todo |
