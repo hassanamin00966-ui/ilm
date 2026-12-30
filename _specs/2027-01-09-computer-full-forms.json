@@ -1,0 +1,12 @@
+{"type":"reel","label":"Computer • Full Forms","topic":"Computer full forms","area":"Computer / IT",
+"caption_hook":"10 computer full forms that keep coming up in PPSC papers. Save this reel for your final revision. 💻",
+"hashtags":["#PPSC","#PPSCMCQs","#ComputerMCQs","#ComputerKnowledge","#GeneralKnowledge"],
+"frames":[
+{"kicker":"PPSC COMPUTER","head":"10 full forms you must know","size":96,"dur":4},
+{"kicker":"HARDWARE","head":"CPU\nRAM","body":"Central Processing Unit\nRandom Access Memory","note":"RAM is volatile: it loses data when power goes off","size":96,"dur":7},
+{"kicker":"MEMORY & PORTS","head":"ROM\nUSB","body":"Read Only Memory\nUniversal Serial Bus","note":"ROM is non-volatile: it keeps data without power","size":96,"dur":7},
+{"kicker":"INTERNET","head":"HTTP\nURL","body":"HyperText Transfer Protocol\nUniform Resource Locator","note":"HTTPS: the S stands for Secure","size":96,"dur":7},
+{"kicker":"FILE FORMATS","head":"PDF\nGIF","body":"Portable Document Format\nGraphics Interchange Format","note":"PDF was created by Adobe","size":96,"dur":7},
+{"kicker":"SYSTEM & NETWORK","head":"BIOS\nLAN","body":"Basic Input/Output System\nLocal Area Network","note":"BIOS runs first when the computer starts","size":96,"dur":7},
+{"head":"Follow @ilmistaed for daily PPSC MCQs","body":"Free PPSC mock test: link in bio","size":88,"dur":4}
+]}
