@@ -37,7 +37,7 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 29 Dec | Reel | 2026 year in review: top exam-relevant events | sent |
 | 30 Dec | Carousel | Geography: highest peaks & mountain passes | sent |
 | 31 Dec | Carousel | Islamic Studies: facts about the Holy Quran | sent |
-| 1 Jan | Carousel | Urdu: famous poets & their titles | scheduled |
+| 1 Jan | Carousel | Urdu: famous poets & their titles | sent |
 | 2 Jan | Reel | Maths: averages & ratios | scheduled |
 | 3 Jan | Carousel | Weekly Test 3 + PPSC course promo | scheduled |
 | 4 Jan | Carousel | 18th Amendment: main changes | scheduled |
@@ -47,5 +47,5 @@ Rule for slots: current-affairs reels (Tuesdays) are made 1-2 days before with f
 | 8 Jan | Carousel | English: synonyms & antonyms | scheduled |
 | 9 Jan | Reel | Computer: full forms | scheduled |
 | 10 Jan | Carousel | Weekly Test 4 | scheduled |
-| 11 Jan | Carousel | Pak Studies: Sir Syed & the Aligarh Movement | todo |
+| 11 Jan | Carousel | Pak Studies: Sir Syed & the Aligarh Movement | scheduled |
 | 12 Jan | Reel | Current affairs + 30-day wrap | todo |
